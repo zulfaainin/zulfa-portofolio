@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Salin Alamat Email
+ // 4. Salin Alamat Email Saat Alamat Diklik
   const copyEmailBtn = document.getElementById('copyEmailBtn');
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', async () => {
@@ -61,7 +61,13 @@ document.addEventListener('DOMContentLoaded', () => {
         await navigator.clipboard.writeText(email);
         showToast('Email address copied');
       } catch {
-        showToast(email);
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('Email address copied');
       }
     });
   }
