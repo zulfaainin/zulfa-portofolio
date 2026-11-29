@@ -31,86 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 2800);
   }
 
-  // 3. Preview Ganti Foto Profil Langsung di Browser
-  const profileUpload = document.getElementById('profileUpload');
-  const profileImg = document.getElementById('profileImg');
-
-  if (profileUpload && profileImg) {
-    profileUpload.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        profileImg.src = event.target.result;
-        showToast('Foto profil diperbarui untuk pratinjau');
-      };
-      reader.readAsDataURL(file);
-    });
-  }
-
-  // 4. Preview Ganti Gambar Karya Publikasi yang Sudah Ada
-  function bindCardImageInput(input) {
-    input.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const card = input.closest('.work-card');
-      const img = card ? card.querySelector('.work-img') : null;
-      if (!img) return;
-
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        img.src = event.target.result;
-        showToast('Gambar karya berhasil diganti');
-      };
-      reader.readAsDataURL(file);
-    });
-  }
-
-  document.querySelectorAll('.card-img-input').forEach(bindCardImageInput);
-
-  // 5. Tambah Kartu Karya Publikasi Baru Secara Dinamis
-  const addWorkInput = document.getElementById('addWorkInput');
-  const galleryGrid = document.getElementById('galleryGrid');
-
-  if (addWorkInput && galleryGrid) {
-    addWorkInput.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        const article = document.createElement('article');
-        article.className = 'work-card reveal visible';
-        article.innerHTML = `
-          <div class="work-media">
-            <img src="${event.target.result}" alt="Karya Publikasi Baru" class="work-img" />
-            <div class="work-overlay">
-              <label class="replace-btn">
-                Ganti Gambar
-                <input type="file" accept="image/*" class="card-img-input" hidden />
-              </label>
-            </div>
-          </div>
-          <div class="work-info">
-            <div class="work-meta">
-              <span>Social Media</span>
-              <span>2026</span>
-            </div>
-            <h3 contenteditable="true">Judul Karya Publikasi</h3>
-            <p contenteditable="true">Klik teks ini untuk menulis deskripsi singkat karya publikasi kamu.</p>
-          </div>
-        `;
-
-        galleryGrid.appendChild(article);
-        const newInput = article.querySelector('.card-img-input');
-        if (newInput) bindCardImageInput(newInput);
-        showToast('Karya baru ditambahkan — klik judul/deskripsi untuk mengedit');
-      };
-      reader.readAsDataURL(file);
-    });
-  }
-
-  // 6. Filter Pengalaman Organisasi & Kepanitiaan
+  // 3. Filter Pengalaman Organisasi & Kepanitiaan
   const filterBtns = document.querySelectorAll('.filter-btn');
   const timelineRows = document.querySelectorAll('.timeline-row');
 
@@ -131,21 +52,21 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 7. Salin Alamat Email
+  // 4. Salin Alamat Email
   const copyEmailBtn = document.getElementById('copyEmailBtn');
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', async () => {
       const email = copyEmailBtn.dataset.email;
       try {
         await navigator.clipboard.writeText(email);
-        showToast('Alamat email berhasil disalin');
+        showToast('Email address copied');
       } catch {
         showToast(email);
       }
     });
   }
 
-  // 8. Smooth Scroll Reveal
+  // 5. Smooth Scroll Reveal
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
