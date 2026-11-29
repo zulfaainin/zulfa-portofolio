@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zulfa Ainin Nawa — Portfolio</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Subtle Paper Grain Texture -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Zulfa Ainin Nawa</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Capabilities</a>
+        <a href="#honors">Honors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1 class="hero-title">
+            Bridging <em>technical precision</em> with thoughtful visual storytelling.
+          </h1>
+          <p class="hero-desc">
+            Information Technology undergraduate at Universitas Gadjah Mada with interests in software engineering, embedded systems, public relations, and social media visual curation.
+          </p>
+          <div class="hero-actions">
+            <a href="#publications" class="btn btn-primary">Selected Work</a>
+            <a href="#experience" class="btn btn-ghost">Experience</a>
+          </div>
+        </div>
+
+       <div class="hero-portrait reveal">
+          <figure class="portrait-frame">
+            <!-- ============================================================
+                 GANTI FOTO PROFIL KAMU DI SINI:
+                 Simpan foto di folder "assets/" lalu ubah src di bawah ini,
+                 contoh: src="assets/foto-zulfa.jpg"
+                 ============================================================ -->
+            <img id="profileImg" src="assets/fotodepan.jpeg" alt="Profile photo of Zulfa Ainin Nawa" />
+            <figcaption class="portrait-caption">
+              <span>Zulfa Ainin Nawa</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee Strip -->
+    <div class="editorial-strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>Information Technology UGM</span>
+        <span class="dot">&bull;</span>
+        <span>Public Relations &amp; Liaison Officer</span>
+        <span class="dot">&bull;</span>
+        <span>Social Media &amp; Publication</span>
+        <span class="dot">&bull;</span>
+        <span>Embedded Systems &amp; IoT</span>
+        <span class="dot">&bull;</span>
+        <span>Information Engineering UGM</span>
+        <span class="dot">&bull;</span>
+        <span>Public Relations &amp; Liaison Officer</span>
+        <span class="dot">&bull;</span>
+        <span>Social Media &amp; Publication</span>
+        <span class="dot">&bull;</span>
+        <span>Embedded Systems &amp; IoT</span>
+        <span class="dot">&bull;</span>
+      </div>
+    </div>
+
+    <!-- About & Academic Background -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="section-label reveal">
+          <span class="index">01</span>
+          <h2>Profile</h2>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="lead-statement">
+            Undergraduate student in Information Technology at the Department of Electrical and Information Engineering (DTETI), Universitas Gadjah Mada (2025 — Present)
+          </p>
+          <div class="about-columns">
+            <p>
+              focusing on object-oriented programming, relational databases, computer networks, and microcontroller systems. Outside coursework, I am actively involved in public relations, liaison officer roles, and visual publication—managing information flow and visual identity for faculty and national-level events.
+            </p>
+          </div>
+
+          <div class="meta-bar">
+            <div class="meta-item">
+              <span class="meta-title">Institution</span>
+              <span class="meta-value">Universitas Gadjah Mada</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-title">Major</span>
+              <span class="meta-value">Information Technology (DTETI)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-title">Languages</span>
+              <span class="meta-value">Indonesian, Javanese, English (TOEFL 503), Basic Arabic &amp; Korean</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media & Publication Showcase -->
+    <section id="publications" class="section section-tinted">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="index">02</span>
+        <h2>Selected Works &amp; Highlights</h2>
+      </div>
+    </div>
+
+       <div class="gallery-grid" id="galleryGrid">
+          <!-- KARYA 1 -->
+          <article class="work-card reveal">
+            <div class="work-media">
+              <!-- GANTI GAMBAR KARYA 1 DI SINI: src="assets/nama-file-1.jpg" -->
+              <img src="assets/portooph.jpeg" alt="Open House & Capstone Expo DTETI UGM publication & Social Media Manager" class="work-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>Publication</span>
+                <span>2025 — 2026</span>
+              </div>
+              <h3 contenteditable="true">Open House &amp; Capstone Expo DTETI</h3>
+              <p contenteditable="true">Design briefs for Instagram feeds and social media content creation for Open House DTETI FT UGM 2026. Also managing some official instagram and tiktok accounts.</p>
+            </div>
+          </article>
+
+          <!-- KARYA 2 -->
+          <article class="work-card reveal">
+            <div class="work-media">
+              <!-- GANTI GAMBAR KARYA 2 DI SINI: src="assets/nama-file-2.jpg" -->
+              <img src="assets/portolo.jpeg" alt="Public Relations & Liaison Work" class="work-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>PR & LO</span>
+                <span>2026</span>
+              </div>
+              <h3 contenteditable="true">Public Relations &amp; Liaison Work</h3>
+              <p contenteditable="true">Coordinating external outreach, participant communication, and institutional visits across campus events.</p>
+            </div>
+          </article>
+
+          <!-- KARYA 3 -->
+          <article class="work-card reveal">
+            <div class="work-media">
+              <!-- GANTI GAMBAR KARYA 3 DI SINI: src="assets/nama-file-3.jpg" -->
+              <img src="assets/portoui.jpeg" alt="KMTETI UGM" class="work-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>External Relations</span>
+                <span>2026</span>
+              </div>
+              <h3 contenteditable="true">KMTETI UGM Media Partner &amp; Press</h3>
+              <p contenteditable="true">Comparative study visits and media partnership publications.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Leadership -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="index">03</span>
+            <h2>Experience &amp; Roles</h2>
+          </div>
+          <div class="filter-tabs" role="tablist">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="lead">Coordinator &amp; Mentor</button>
+            <button class="filter-btn" data-filter="pr">PR, LO &amp; Media</button>
+          </div>
+        </div>
+
+        <div class="timeline-list" id="experienceList">
+          <div class="timeline-row reveal" data-category="lead pr">
+            <span class="time">2026 — Present</span>
+            <div class="role-main">
+              <h3>Coordinator of Public Relation &amp; Liaison Officer</h3>
+              <span class="org">NESCO 2027</span>
+            </div>
+            <p class="role-desc">Leading public relations strategy, external communications, and participant coordination across NESCO 2027 events.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="lead pr">
+            <span class="time">2026 — Nov 2026</span>
+            <div class="role-main">
+              <h3>Coordinator of Social Media &amp; Publication Division</h3>
+              <span class="org">Open House &amp; Capstone Expo DTETI FT UGM 2026</span>
+            </div>
+            <p class="role-desc">Directed visual guidelines, posting schedules, and digital publication consistency for the Open House and Capstone Expo series.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="lead">
+            <span class="time">2026 — Sept 2026</span>
+            <div class="role-main">
+              <h3>Student Mentor / Facilitator</h3>
+              <span class="org">TETI Lab Skill 2026</span>
+            </div>
+            <p class="role-desc">Guided incoming students through hands-on lab sessions covering hardware, software, and foundational engineering skills.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="lead">
+            <span class="time">Mar 2026 — Oct 2026</span>
+            <div class="role-main">
+              <h3>Student Mentor / Facilitator</h3>
+              <span class="org">Indonesian Student Research Olympiad (OPSI) 2026</span>
+            </div>
+            <p class="role-desc">Mentored high school teams in research design and technology prototype development for the national OPSI competition.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="pr">
+            <span class="time">2026 — Present</span>
+            <div class="role-main">
+              <h3>Staff of Humas (Contact Persons &amp; Visits)</h3>
+              <span class="org">KMTETI FT UGM</span>
+            </div>
+            <p class="role-desc">Handled official student association contact duties and coordinated institutional visits and comparative studies.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="pr">
+            <span class="time">2026 — Present</span>
+            <div class="role-main">
+              <h3>Staff of Humas External</h3>
+              <span class="org">KOMATIK UGM 2026</span>
+            </div>
+            <p class="role-desc">Managed external relations, partner outreach, and event publications for UGM's information and communication technology community.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="pr">
+            <span class="time">May — Oct 2026</span>
+            <div class="role-main">
+              <h3>Public Relations &amp; Liaison Officer Committee</h3>
+              <span class="org">NESCO 2026, FIND IT! 2026, Technocorner 2026 &amp; GAMACUP 2026</span>
+            </div>
+            <p class="role-desc">Served as a communication bridge between organizing committees, competition participants, and external partners across major UGM events.</p>
+          </div>
+
+          <div class="timeline-row reveal" data-category="pr">
+            <span class="time">Sept — Dec 2025</span>
+            <div class="role-main">
+              <h3>Social Media &amp; Event Committee</h3>
+              <span class="org">Open House DTETI 2025 &amp; ENFORUN 2025</span>
+            </div>
+            <p class="role-desc">Contributed to social media content production for Open House DTETI 2025 and event security operations for ENFORUN 2025.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Certifications -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="index">04</span>
+            <h2>Capabilities &amp; Courses</h2>
+          </div>
+        </div>
+
+        <div class="capabilities-grid">
+          <div class="cap-block reveal">
+            <h3>Software &amp; Engineering</h3>
+            <ul class="clean-list">
+              <li><strong>C++ Programming</strong> — Object-Oriented Programming &amp; data structures</li>
+              <li><strong>PostgreSQL</strong> — Relational database design &amp; SQL querying</li>
+              <li><strong>Arduino IDE &amp; Wokwi</strong> — Microcontroller programming, sensor integration &amp; circuit simulation</li>
+              <li><strong>Cisco Packet Tracer</strong> — Network topology design, IP addressing &amp; routing simulation</li>
+            </ul>
+          </div>
+
+          <div class="cap-block reveal">
+            <h3>Design &amp; Communication</h3>
+            <ul class="clean-list">
+              <li><strong>Visual Publication (Canva)</strong> — Social media feeds, event posters &amp; visual campaign assets</li>
+              <li><strong>Public Relations &amp; LO</strong> — Partnership outreach, external liaison &amp; participant coordination</li>
+              <li><strong>Productivity Suite</strong> — Microsoft Office (Word, Excel, PowerPoint, Teams) &amp; Google Workspace</li>
+              <li><strong>Multilingual</strong> — Indonesian, Javanese, English, plus basic Arabic &amp; Korean</li>
+            </ul>
+          </div>
+
+          <div class="cap-block reveal">
+            <h3>Certifications &amp; Training</h3>
+            <ul class="clean-list">
+              <li><strong>Intermediate SQL</strong> — DataCamp (2026)</li>
+              <li><strong>Introduction to Relational Databases in SQL</strong> — DataCamp (2026)</li>
+              <li><strong>Artificial Intelligence Bootcamp</strong> — 2-Week AI Specialization (2026)</li>
+              <li><strong>English Training for TOEFL</strong> — Small England / SE, Score 503 (2025)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honors & Awards -->
+    <section id="honors" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="index">05</span>
+            <h2>Honors &amp; Competitions</h2>
+          </div>
+        </div>
+
+        <div class="honors-grid reveal">
+          <div class="honor-item">
+            <span class="honor-year">2025</span>
+            <h4>Valedictorian / Top Science Graduate</h4>
+            <p>Top graduate of the Science Honors track with the highest GPA and 1st rank in cohort for six consecutive semesters (2022–2025).</p>
+          </div>
+
+          <div class="honor-item">
+            <span class="honor-year">2024</span>
+            <h4>1st Place &amp; Best Individual Performance</h4>
+            <p>1st Place and Best Individual Performance award at the Battle of Brain competition, Universitas Muria Kudus.</p>
+          </div>
+
+          <div class="honor-item">
+            <span class="honor-year">2024</span>
+            <h4>Silver Medalist in Mathematics — Airlangga Science Olympiad</h4>
+            <p>Won a silver medal in Mathematics along with bronze medals in Biology, Chemistry, and Physics.</p>
+          </div>
+
+          <div class="honor-item">
+            <span class="honor-year">2024</span>
+            <h4>National Finalist — KOSSMI Mathematics</h4>
+            <p>National finalist in Mathematics at KOSSMI and Top 8 Finalist at the Muria Kudus Mathematics Competition.</p>
+          </div>
+
+          <div class="honor-item">
+            <span class="honor-year">2023</span>
+            <h4>Silver Medalist — Indonesian Madrasah Olympiad</h4>
+            <p>Won a silver medal in Mathematics at the national-level Indonesian Madrasah Olympiad.</p>
+          </div>
+
+          <div class="honor-item">
+            <span class="honor-year">2023 — 2024</span>
+            <h4>1st Place LCC Science &amp; OSN/KSM Contender</h4>
+            <p>1st Place in the Science, Health, and Islamic Quiz Bowl at RSI NU Demak (2023) and district representative for OSN and KSM Mathematics (2023–2024).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-tinted">
+      <div class="container contact-wrap reveal">
+        <span class="index">06 — Get in Touch</span>
+        <h2 class="contact-heading">
+          Open for collaborations, projects, and <em>meaningful conversations.</em>
+        </h2>
+
+        <div class="contact-links">
+          <a href="mailto:zulfaaininnawa123@gmail.com" class="contact-pill">zulfaaininnawa123@gmail.com</a>
+          <button type="button" class="contact-pill" id="copyEmailBtn" data-email="zulfaaininnawa123@gmail.com">Copy Email</button>
+          <a href="https://www.linkedin.com/in/zulfa-ainin-nawa-4068a637b" target="_blank" rel="noopener noreferrer" class="contact-pill">LinkedIn</a>
+          <a href="https://wa.me/6283865340087" target="_blank" rel="noopener noreferrer" class="contact-pill">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Zulfa Ainin Nawa</span>
+      <span>Yogyakarta, Indonesia</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- File JavaScript Terpisah -->
+  <script src="script.js"></script>
+</body>
+</html>
